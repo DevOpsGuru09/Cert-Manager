@@ -1,7 +1,11 @@
 replicaCount: 1
-extraArgs:
-  - --dns01-recursive-nameservers=1.1.1.1:53,9.9.9.9:53
-  - --dns01-recursive-nameservers-only
+
+# Use public recursive resolvers for the ACME DNS-01 self-check so the check
+# reads Cloudflare's public TXT records instead of the cluster's split-horizon
+# DNS zone for devopsgurupro.in.
+dns01RecursiveNameservers: "1.1.1.1:53,9.9.9.9:53"
+dns01RecursiveNameserversOnly: true
+
 podDnsPolicy: None
 podDnsConfig:
   nameservers:

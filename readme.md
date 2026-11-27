@@ -25,7 +25,7 @@
 <h2>🔄 Requirements</h2>
 <p>To use this repository effectively, ensure you have:</p>
 <ul>
-    <li><strong>Kubernetes Cluster</strong>: Version 1.19 or later.</li>
+    <li><strong>Kubernetes Cluster</strong>: Version 1.33-1.36 (this platform targets v1.35.7).</li>
     <li><strong>Helm</strong>: Version 3.0 or later.</li>
     <li><strong>kubectl</strong>: Configured to communicate with your cluster.</li>
     <li><strong>DNS Provider API Access</strong>: For DNS-01 challenges (e.g., Cloudflare, AWS Route53).</li>
